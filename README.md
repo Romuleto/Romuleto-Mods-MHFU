@@ -94,7 +94,7 @@ Adiciona uma pequena janela no estilo da interface original do MHP2G durante as 
 
 ![BossDPS Preview](/images/ULJM05500_00002.png)
 
-> 🎬 **Vídeo:** [Assistir demonstração do BossDPS](docs/media/boss_dps_demo.mp4)
+> 🎬 **Vídeo:** [Assistir demonstração do BossDPS](https://youtu.be/dpNDGsuwyFc?si=heoJtvQV_UZhB6R5)
 
 </details>
 
@@ -200,7 +200,7 @@ Adiciona ícones visuais ao lado do nome dos caçadores no **Guild Hall / Lobby 
 
 ![GuildHallFriends Preview](/images/guild_hall_friends.png)
 
-> 🎬 **Vídeo:** [Assistir demonstração do GuildHallFriends](docs/media/guild_hall_friends_demo.mp4)
+> 🎬 **Vídeo:** [Assistir demonstração do GuildHallFriends](https://youtu.be/89r318jUYh0?si=AhCmDJebhIFxgj82)
 
 </details>
 
