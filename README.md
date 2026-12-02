@@ -191,7 +191,7 @@ Em partidas online via Ad-Hoc (PPSSPP / HunsterVerse / ZeroTier / Radmin VPN), a
 ---
 
 <details>
-<summary><h4>2. GuildHallFriends (Ícones de Guild Card e 48 Awards)</h4></summary>
+<summary><h4>2. GuildHallFriends (Ícones no Guild Hall)</h4></summary>
 
 Adiciona ícones visuais ao lado do nome dos caçadores no **Guild Hall / Lobby Online** (tanto na lista de jogadores no canto da tela quanto no nome em cima da cabeça de cada personagem), facilitando saber na hora quem já está na sua lista de Guild Cards e quem já completou todas as Awards.
 
@@ -455,7 +455,7 @@ Over PSP Ad-Hoc networking (PPSSPP / HunsterVerse / ZeroTier / Radmin VPN), netw
 ---
 
 <details>
-<summary><h4>2. GuildHallFriends (Guild Card & 48 Awards Icons)</h4></summary>
+<summary><h4>2. GuildHallFriends (Icons in the Guild Hall)</h4></summary>
 
 Displays status icons next to hunter names in the **Online Gathering Hall / Lobby** (both in the top-right player roster and floating overhead names), making it easy to spot who is already in your Guild Card list and who has completed all Awards.
 
