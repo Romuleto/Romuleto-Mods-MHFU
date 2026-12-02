@@ -474,7 +474,7 @@ Displays status icons next to hunter names in the **Online Gathering Hall / Lobb
 <details>
 <summary>🖼️ Preview Image & 🎬 Demo Video (Click to open)</summary>
 
-![GuildHallFriends Preview](docs/media/guild_hall_friends_preview.png)
+![GuildHallFriends Preview](/images/guild_hall_friends.png)
 
 > 🎬 **Vídeo:** [Watch GuildHallFriends Showcase](https://www.youtube.com/watch?v=89r318jUYh0)
 
