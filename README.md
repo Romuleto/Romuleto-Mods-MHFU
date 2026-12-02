@@ -16,7 +16,7 @@
 <details open>
 <summary><h2>🇧🇷 Português (Brasil) — Clique para expandir / recolher</h2></summary>
 
-> [!IMPORTANT]
+>[!IMPORTANT]
 > **Compatibilidade:** Todos os plugins desta coleção foram testados **exclusivamente** na ISO de **Monster Hunter Portable 2nd G (`ULJM-05500`) com o patch FUComplete 1.4**. Eles *podem* funcionar em outras versões ou com outros patches caso a estrutura do jogo coincida, mas o funcionamento **não é garantido** fora desse ambiente (não são compatíveis diretamente com as versões americanas/europeias `ULUS10391` / `ULES01213`).
 
 | Mod | Arquivo do Plugin | Resumo |
