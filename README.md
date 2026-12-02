@@ -33,7 +33,7 @@ Estes mods são distribuídos como **plugins compilados nativos do PSP (`.prx`)*
 2. Se o jogo estiver habilitado (`ULJM05500 = true`), o emulador carrega o arquivo `.prx` junto com o jogo na memória do PSP.
 3. Cada plugin atua apenas nos momentos certos (Lobby Online ou Quest) e aplica suas alterações em tempo real, restaurando o comportamento padrão automaticamente quando você sai da área ou da missão.
 
-> [!CAUTION]
+> 🛑
 > **Não altere `ModVersion` nem `Author` no `plugin.ini`:** os plugins validam `ModVersion = 1.0` e `Author = Romuleto` ao iniciar. Se esses campos forem alterados ou removidos, os plugins são desativados automaticamente ou exibem erro na tela.
 
 ---
@@ -73,7 +73,7 @@ Abra o `plugin.ini` dentro da pasta do mod desejado e altere a linha abaixo da s
 ULJM05500 = true    # true = ativado | false = desativado
 ```
 
-> [!WARNING]
+> ⚠️
 > **Evite carregar Save States antigos!** Sempre que instalar, atualizar ou ativar/desativar um plugin, **inicie o jogo pelo boot normal (sem usar um Save State criado antes da alteração)**. Save States restauram a memória antiga congelada e podem impedir o funcionamento correto dos plugins ou causar travamentos.
 
 </details>
@@ -297,7 +297,7 @@ These mods are distributed as **pre-compiled native PSP plugins (`.prx`)** for *
 2. If the game ID (`ULJM05500 = true`) is enabled, PPSSPP loads the `.prx` directly into PSP memory alongside the game.
 3. Each plugin automatically detects whether you are in the Online Gathering Hall or in a Quest, applies its features in real time, and cleanly restores normal game behavior whenever you leave.
 
-> [!CAUTION]
+> 🛑
 > **Do not change `ModVersion` or `Author` in `plugin.ini`:** every plugin verifies `ModVersion = 1.0` and `Author = Romuleto` on startup. Modifying or removing those lines disables the plugins or triggers an error notice on screen.
 
 ---
@@ -337,7 +337,7 @@ Open the `plugin.ini` file inside the mod's folder and toggle the line under `[g
 ULJM05500 = true    # true = enabled | false = disabled
 ```
 
-> [!WARNING]
+> ⚠️
 > **Avoid old Save States!** Whenever you install, update, or toggle a plugin, **boot the game normally instead of loading a Save State made before the change**. Save States freeze prior memory state and can cause broken behavior or crashes when plugin states change.
 
 </details>
