@@ -204,7 +204,11 @@ Adiciona ícones visuais ao lado do nome dos caçadores no **Guild Hall / Lobby 
 
 ![GuildHallFriends Preview](/images/guild_hall_friends.png)
 
-> 🎬 **Vídeo:** [Assistir demonstração do GuildHallFriends](https://youtu.be/89r318jUYh0?si=AhCmDJebhIFxgj82)
+> 🎬 **Vídeo:** [Assistir demonstração do GuildHallFriends](https://www.youtube.com/watch?v=89r318jUYh0)
+
+<a href="https://www.youtube.com/watch?v=dpNDGsuwyFc">
+  <img src="https://img.youtube.com/vi/89r318jUYh0/hqdefault.jpg" alt="Assistir demonstração do BossDPS" width="600" />
+</a>
 
 </details>
 
@@ -360,9 +364,13 @@ Adds a compact native-style MHP2G HUD overlay during hunts displaying the large 
 <details>
 <summary>🖼️ Preview Image & 🎬 Demo Video (Click to open)</summary>
 
-![BossDPS Preview](docs/media/boss_dps_preview.png)
+![BossDPS Preview](/images/ULJM05500_00002.png)
 
-> 🎬 **Video:** [Watch BossDPS Showcase](docs/media/boss_dps_demo.mp4)
+ > 🎬 **Vídeo:** [Watch BossDPS Showcase](https://www.youtube.com/watch?v=dpNDGsuwyFc)
+
+<a href="https://www.youtube.com/watch?v=dpNDGsuwyFc">
+  <img src="https://img.youtube.com/vi/dpNDGsuwyFc/hqdefault.jpg" alt="Assistir demonstração do BossDPS" width="600" />
+</a>
 
 </details>
 
@@ -468,7 +476,11 @@ Displays status icons next to hunter names in the **Online Gathering Hall / Lobb
 
 ![GuildHallFriends Preview](docs/media/guild_hall_friends_preview.png)
 
-> 🎬 **Video:** [Watch GuildHallFriends Showcase](docs/media/guild_hall_friends_demo.mp4)
+> 🎬 **Vídeo:** [Watch GuildHallFriends Showcase](https://www.youtube.com/watch?v=89r318jUYh0)
+
+<a href="https://www.youtube.com/watch?v=dpNDGsuwyFc">
+  <img src="https://img.youtube.com/vi/89r318jUYh0/hqdefault.jpg" alt="Assistir demonstração do BossDPS" width="600" />
+</a>
 
 </details>
 
