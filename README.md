@@ -94,7 +94,7 @@ Adiciona uma pequena janela no estilo da interface original do MHP2G durante as 
 
 ![BossDPS Preview](/images/ULJM05500_00002.png)
 
-> 🎬 **Vídeo:** [Assistir demonstração do BossDPS](https://youtu.be/dpNDGsuwyFc?si=heoJtvQV_UZhB6R5)
+> 🎬 **Vídeo:** [Assistir demonstração do BossDPS](https://img.youtube.com/vi/dpNDGsuwyFc/hqdefault.jpg)](https://www.youtube.com/watch?v=dpNDGsuwyFc)
 
 </details>
 
