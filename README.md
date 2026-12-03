@@ -298,7 +298,7 @@ Transforma o ícone original da espada no HUD em um indicador progressivo em tem
 <details>
 <summary>🖼️ Imagem & 🎬 Vídeo de Demonstração (Clique para abrir)</summary>
 
-![SharpnessIndicator Preview](docs/media/sharpness_indicator_preview.png)
+![SharpnessIndicator Preview](/images/sharpness_indicator_preview.png)
 
 > 🎬 **Vídeo:** [Assistir demonstração do do SharpnessIndicator](https://www.youtube.com/watch?v=k0K0NtrS6yk)
 
@@ -620,7 +620,7 @@ Turns the native HUD sword icon into a real-time progressive gauge, showing exac
 <details>
 <summary>🖼️ Preview Image & 🎬 Demo Video (Click to open)</summary>
 
-![SharpnessIndicator Preview](docs/media/sharpness_indicator_preview.png)
+![SharpnessIndicator Preview](/images/sharpness_indicator_preview.png)
 
 > 🎬 **Vídeo:** [Watch SharpnessIndicator Showcase](https://www.youtube.com/watch?v=k0K0NtrS6yk)
 
