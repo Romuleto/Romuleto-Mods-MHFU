@@ -24,6 +24,8 @@
 | **BossDPS** | `boss_dps.prx` | Contador de dano em tempo real por jogador, barra proporcional e HP do monstro |
 | **GuildHallFriends** | `guild_hall_friends.prx` | Exibe ícones para jogadores desconhecidos/amigos/full award nos nomes dos caçadores no Guild Hall |
 | **TrapRemover** | `trap_remover.prx` | Permite recolher sua própria Pitfall ou Shock Trap armada apertando `○` |
+| **SharpnessIndicator** | `sharpness_indicator.prx` | Esvazia visualmente a lâmina da espada no HUD conforme a afiação do nível atual diminui |
+
 
 ### Como os plugins funcionam?
 
@@ -59,6 +61,9 @@ memstick/
         │   └── plugin.ini
         ├── GuildHallFriends/
         │   ├── guild_hall_friends.prx
+        │   └── plugin.ini
+        ├── SharpnessIndicator/
+        │   ├── sharpness_indicator.prx
         │   └── plugin.ini
         └── TrapRemover/
             ├── trap_remover.prx
@@ -256,7 +261,7 @@ Permite **recolher sua própria armadilha armada** durante uma missão pressiona
 #### Como funciona e Regras de Segurança
 - Suporta **Pitfall Trap** e **Shock Trap**.
 - Chegue perto da sua trap armada e aperte **`○` (Bolinha)** com a **arma embainhada** (funciona parado, andando ou correndo).
-- O personagem executa a animação de agachar (~0,67s), remove a trap de forma sincronizada no **Multiplayer** (tanto para Host quanto para Guest) e devolve **1x Trap** para a sua bolsa.
+- O personagem executa a animação de agachar, remove a trap de forma sincronizada no **Multiplayer** (tanto para Host quanto para Guest) e devolve **1x Trap** para a sua bolsa.
 - **Proteções e anti-exploit:**
   - Só permite recolher **a sua própria armadilha** (no multiplayer ninguém consegue pegar a trap de outro jogador).
   - **Não ativa com a arma sacada**.
@@ -284,6 +289,51 @@ ULJM05500 = true
 </details>
 
 ---
+---
+
+<details>
+<summary><h4>4. SharpnessIndicator (Indicador Visual de Afiação)</h4></summary>
+
+Transforma o ícone original da espada no HUD em um indicador progressivo em tempo real, mostrando exatamente quanto falta para a sua afiação atual cair para o próximo nível — preservando o efeito de brilho pulsante original do jogo.
+
+<details>
+<summary>🖼️ Imagem & 🎬 Vídeo de Demonstração (Clique para abrir)</summary>
+
+![SharpnessIndicator Preview](docs/media/sharpness_indicator_preview.png)
+
+> 🎬 **Vídeo:** [Assistir demonstração do SharpnessIndicator](docs/media/sharpness_indicator_demo.mp4)
+
+</details>
+
+#### Como funciona
+- Fica ativo **apenas dentro das quests** e **somente com armas corpo a corpo (Blademaster)** equipadas (armas de Gunner como Light Bowgun, Heavy Bowgun e Bow não possuem afiação e não sofrem alterações).
+- Esvazia a cor e o brilho pulsante da lâmina **da direita para a esquerda** (da ponta em direção à guarda) proporcionalmente à afiação restante dentro da cor atual, deixando o trecho já gasto **escuro/apagado** enquanto o cabo e a guarda permanecem intactos.
+- Conta com transição suave sub-pixel na ponta ativa da lâmina, garantindo retorno visual claro a cada golpe mesmo em barras de afiação muito longas.
+- Respeita automaticamente a tabela exata de cada arma, os efeitos de skills como **Sharpness +1** e **Razor Sharp / Sharp Sword**, o máximo natural da arma (mesmo quando termina no meio de uma cor) e o limite máximo **Roxo** do jogo.
+- Ao afiar com **Whetstone** (Pedra de Afiar), a lâmina preenche novamente na hora.
+- Funciona 100% localmente no HUD do jogador, sem qualquer impacto no multiplayer.
+
+#### ⚙️ Opções do `plugin.ini` (`PSP/PLUGINS/SharpnessIndicator/plugin.ini`)
+
+```ini
+[options]
+version = 1
+type = prx
+filename = sharpness_indicator.prx
+ModVersion = 1.0
+Author = Romuleto
+
+[games]
+ULJM05500 = true
+```
+
+- Não há configurações extras além de `ULJM05500 = true/false` para ativar ou desativar o mod.
+
+</details>
+
+</details>
+
+---
 
 <details>
 <summary><h2>🇺🇸 English — Click to expand / collapse</h2></summary>
@@ -296,6 +346,7 @@ ULJM05500 = true
 | **BossDPS** | `boss_dps.prx` | Real-time per-player damage counter, proportional bar, and large monster HP overlay |
 | **GuildHallFriends** | `guild_hall_friends.prx` | Displays icons for unknow/friend/full award next to hunter names in the Gathering Hall |
 | **TrapRemover** | `trap_remover.prx` | Lets you pick up your own armed Pitfall or Shock Trap by pressing `○` |
+| **SharpnessIndicator** | `sharpness_indicator.prx` | Progressively drains the HUD sword blade from right to left as your current sharpness depletes |
 
 ### How do these plugins work?
 
@@ -331,6 +382,9 @@ memstick/
         │   └── plugin.ini
         ├── GuildHallFriends/
         │   ├── guild_hall_friends.prx
+        │   └── plugin.ini
+        ├── SharpnessIndicator/
+        │   ├── sharpness_indicator.prx
         │   └── plugin.ini
         └── TrapRemover/
             ├── trap_remover.prx
@@ -528,7 +582,7 @@ Lets you **pick up your own armed trap** during a hunt by pressing **Circle (`�
 #### Features & Safety Rules
 - Supports both **Pitfall Trap** and **Shock Trap**.
 - Approach your armed trap and press **`○` (Circle)** with your **weapon sheathed** (works while standing, walking, or sprinting).
-- Plays the native crouch animation (~0.67s), removes the trap cleanly in **Multiplayer** (synced for both Host and Guest), and returns **1x Trap** to your pouch.
+- Plays the native crouch animation, removes the trap cleanly in **Multiplayer** (synced for both Host and Guest), and returns **1x Trap** to your pouch.
 - **Safety & Anti-Exploit Checks:**
   - **Owner-only:** in multiplayer, only the player who placed the trap can pick it up.
   - **Sheathed-only:** cannot trigger while your weapon is drawn.
@@ -550,6 +604,50 @@ ULJM05500 = true
 ```
 
 - No extra options are needed beyond `ULJM05500 = true/false` to toggle the mod on or off.
+
+</details>
+
+---
+
+<details>
+<summary><h4>4. SharpnessIndicator (Visual Sharpness Gauge)</h4></summary>
+
+Turns the native HUD sword icon into a real-time progressive gauge, showing exactly how much sharpness remains in your current tier before it drops — while preserving the game's original pulsing glow effect.
+
+<details>
+<summary>🖼️ Preview Image & 🎬 Demo Video (Click to open)</summary>
+
+![SharpnessIndicator Preview](docs/media/sharpness_indicator_preview.png)
+
+> 🎬 **Video:** [Watch SharpnessIndicator Showcase](docs/media/sharpness_indicator_demo.mp4)
+
+</details>
+
+#### Features
+- Active **only during quests** and **only while a melee weapon (Blademaster)** is equipped (Gunner weapons — Light Bowgun, Heavy Bowgun, and Bow — have no sharpness and remain untouched).
+- Progressively drains the colored blade and pulsing glow **from right to left** (from the tip toward the guard) in proportion to remaining sharpness in the current tier, leaving the spent portion **dark/unlit** while keeping the handle and guard intact.
+- Uses smooth sub-pixel edge shading on the active tip so every hit provides clear visual feedback even on very long sharpness bars.
+- Automatically respects each weapon's exact sharpness table, armor skills such as **Sharpness +1** and **Razor Sharp / Sharp Sword**, natural mid-tier maximums, and the game's **Purple** sharpness cap.
+- Instantly refills as you sharpen with a **Whetstone**.
+- Runs 100% locally on your own HUD with zero multiplayer interference.
+
+#### ⚙️ `plugin.ini` Options (`PSP/PLUGINS/SharpnessIndicator/plugin.ini`)
+
+```ini
+[options]
+version = 1
+type = prx
+filename = sharpness_indicator.prx
+ModVersion = 1.0
+Author = Romuleto
+
+[games]
+ULJM05500 = true
+```
+
+- No extra options are needed beyond `ULJM05500 = true/false` to toggle the mod on or off.
+
+</details>
 
 </details>
 
