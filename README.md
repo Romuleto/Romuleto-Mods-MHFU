@@ -289,7 +289,6 @@ ULJM05500 = true
 </details>
 
 ---
----
 
 <details>
 <summary><h4>4. SharpnessIndicator (Indicador Visual de Afiação)</h4></summary>
@@ -301,7 +300,11 @@ Transforma o ícone original da espada no HUD em um indicador progressivo em tem
 
 ![SharpnessIndicator Preview](docs/media/sharpness_indicator_preview.png)
 
-> 🎬 **Vídeo:** [Assistir demonstração do SharpnessIndicator](docs/media/sharpness_indicator_demo.mp4)
+> 🎬 **Vídeo:** [Assistir demonstração do do SharpnessIndicator](https://www.youtube.com/watch?v=k0K0NtrS6yk)
+
+<a href="https://www.youtube.com/watch?v=dpNDGsuwyFc">
+  <img src="https://img.youtube.com/vi/k0K0NtrS6yk/hqdefault.jpg" alt="Assistir demonstração do BossDPS" width="600" />
+</a>
 
 </details>
 
@@ -619,7 +622,11 @@ Turns the native HUD sword icon into a real-time progressive gauge, showing exac
 
 ![SharpnessIndicator Preview](docs/media/sharpness_indicator_preview.png)
 
-> 🎬 **Video:** [Watch SharpnessIndicator Showcase](docs/media/sharpness_indicator_demo.mp4)
+> 🎬 **Vídeo:** [Watch SharpnessIndicator Showcase](https://www.youtube.com/watch?v=k0K0NtrS6yk)
+
+<a href="https://www.youtube.com/watch?v=dpNDGsuwyFc">
+  <img src="https://img.youtube.com/vi/k0K0NtrS6yk/hqdefault.jpg" alt="Assistir demonstração do BossDPS" width="600" />
+</a>
 
 </details>
 
