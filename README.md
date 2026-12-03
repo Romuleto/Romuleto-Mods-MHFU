@@ -286,8 +286,6 @@ ULJM05500 = true
 
 </details>
 
-</details>
-
 ---
 
 <details>
@@ -300,13 +298,14 @@ Transforma o ícone original da espada no HUD em um indicador progressivo em tem
 
 ![SharpnessIndicator Preview](/images/sharpness_indicator_preview.png)
 
-> 🎬 **Vídeo:** [Assistir demonstração do do SharpnessIndicator](https://www.youtube.com/watch?v=k0K0NtrS6yk)
+> 🎬 **Vídeo:** [Assistir demonstração do SharpnessIndicator](https://www.youtube.com/watch?v=k0K0NtrS6yk)
 
-<a href="https://www.youtube.com/watch?v=dpNDGsuwyFc">
-  <img src="https://img.youtube.com/vi/k0K0NtrS6yk/hqdefault.jpg" alt="Assistir demonstração do BossDPS" width="600" />
+<a href="https://www.youtube.com/watch?v=k0K0NtrS6yk">
+  <img src="https://img.youtube.com/vi/k0K0NtrS6yk/hqdefault.jpg" alt="Assistir demonstração do SharpnessIndicator" width="600" />
 </a>
 
 </details>
+
 
 #### Como funciona
 - Fica ativo **apenas dentro das quests** e **somente com armas corpo a corpo (Blademaster)** equipadas (armas de Gunner como Light Bowgun, Heavy Bowgun e Bow não possuem afiação e não sofrem alterações).
@@ -622,10 +621,10 @@ Turns the native HUD sword icon into a real-time progressive gauge, showing exac
 
 ![SharpnessIndicator Preview](/images/sharpness_indicator_preview.png)
 
-> 🎬 **Vídeo:** [Watch SharpnessIndicator Showcase](https://www.youtube.com/watch?v=k0K0NtrS6yk)
+> 🎬 **Video:** [Watch SharpnessIndicator Showcase](https://www.youtube.com/watch?v=k0K0NtrS6yk)
 
-<a href="https://www.youtube.com/watch?v=dpNDGsuwyFc">
-  <img src="https://img.youtube.com/vi/k0K0NtrS6yk/hqdefault.jpg" alt="Assistir demonstração do BossDPS" width="600" />
+<a href="https://www.youtube.com/watch?v=k0K0NtrS6yk">
+  <img src="https://img.youtube.com/vi/k0K0NtrS6yk/hqdefault.jpg" alt="Watch SharpnessIndicator Showcase" width="600" />
 </a>
 
 </details>
@@ -653,8 +652,6 @@ ULJM05500 = true
 ```
 
 - No extra options are needed beyond `ULJM05500 = true/false` to toggle the mod on or off.
-
-</details>
 
 </details>
 
