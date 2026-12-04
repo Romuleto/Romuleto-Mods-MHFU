@@ -250,11 +250,13 @@ ULJM05500 = true
 Permite **recolher sua própria armadilha armada** durante uma missão pressionando **Bolinha (`○`)** perto dela — ideal para não desperdiçar armadilhas quando o monstro muda de área logo após você montar a trap.
 
 <details>
-<summary>🖼️ Imagem & 🎬 Vídeo de Demonstração (Clique para abrir)</summary>
+<summary>🎬 Vídeo de Demonstração (Clique para abrir)</summary>
 
-![TrapRemover Preview](docs/media/trap_remover_preview.png)
+> 🎬 **Vídeo:** [Assistir demonstração do TrapRemover](https://www.youtube.com/watch?v=89r318jUYh0)
 
-> 🎬 **Vídeo:** [Assistir demonstração do TrapRemover](docs/media/trap_remover_demo.mp4)
+<a href="https://www.youtube.com/watch?v=vrly-rxCqsU">
+  <img src="https://img.youtube.com/vi/vrly-rxCqsU/hqdefault.jpg" alt="Assistir demonstração do BossDPS" width="600" />
+</a>
 
 </details>
 
@@ -573,11 +575,14 @@ ULJM05500 = true
 Lets you **pick up your own armed trap** during a hunt by pressing **Circle (`○`)** near it — handy whenever a monster changes zones right after you place a trap.
 
 <details>
-<summary>🖼️ Preview Image & 🎬 Demo Video (Click to open)</summary>
+<summary>🎬 Demo Video (Click to open)</summary>
 
-![TrapRemover Preview](docs/media/trap_remover_preview.png)
+> 🎬 **Vídeo:** [Watch TrapRemover Showcase](https://www.youtube.com/watch?v=89r318jUYh0)
 
-> 🎬 **Video:** [Watch TrapRemover Showcase](docs/media/trap_remover_demo.mp4)
+<a href="https://www.youtube.com/watch?v=vrly-rxCqsU">
+  <img src="https://img.youtube.com/vi/vrly-rxCqsU/hqdefault.jpg" alt="Assistir demonstração do BossDPS" width="600" />
+</a>
+
 
 </details>
 
