@@ -252,7 +252,7 @@ Permite **recolher sua própria armadilha armada** durante uma missão pressiona
 <details>
 <summary>🎬 Vídeo de Demonstração (Clique para abrir)</summary>
 
-> 🎬 **Vídeo:** [Assistir demonstração do TrapRemover](https://www.youtube.com/watch?v=89r318jUYh0)
+> 🎬 **Vídeo:** [Assistir demonstração do TrapRemover](https://www.youtube.com/watch?v=vrly-rxCqsU)
 
 <a href="https://www.youtube.com/watch?v=vrly-rxCqsU">
   <img src="https://img.youtube.com/vi/vrly-rxCqsU/hqdefault.jpg" alt="Assistir demonstração do BossDPS" width="600" />
@@ -577,7 +577,7 @@ Lets you **pick up your own armed trap** during a hunt by pressing **Circle (`�
 <details>
 <summary>🎬 Demo Video (Click to open)</summary>
 
-> 🎬 **Vídeo:** [Watch TrapRemover Showcase](https://www.youtube.com/watch?v=89r318jUYh0)
+> 🎬 **Vídeo:** [Watch TrapRemover Showcase](https://www.youtube.com/watch?v=vrly-rxCqsU)
 
 <a href="https://www.youtube.com/watch?v=vrly-rxCqsU">
   <img src="https://img.youtube.com/vi/vrly-rxCqsU/hqdefault.jpg" alt="Assistir demonstração do BossDPS" width="600" />
